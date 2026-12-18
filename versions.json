@@ -1,6 +1,6 @@
 {
-  "appVersion": "0.2.6",
-  "dshVersion": "0.3.0-rc.3",
+  "appVersion": "0.2.7",
+  "dshVersion": "0.3.0-rc.4",
   "nodeVersion": "24.22.2",
   "electronVersion": "45.2.1",
   "electronBuilderVersion": "26.18.0"
